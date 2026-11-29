@@ -13,3 +13,7 @@ Public source code must not contain unpublished project evidence. Keep real rese
 ## 0.3.0-dev progress
 
 Native PD-RW-Agent context fallback tested with original hash-matched source subset on synthetic project. Exact rational LP primal/dual certificate tested against analytic optima and exact vertex enumeration. See NATIVE_PILOT.md. Continue operator-host compact resume/Run audit/Forge and independent real research validation; do not replace these by more synthetic fixtures. External specialist execution still pending actual approved isolated host, provider and budget.
+
+## 0.4.0-dev progress
+
+Native Forge classification and group-mean regression DEV comparison exercised on actual CPU fits in synthetic fixtures. Full 40-test regression suite passed in the local source-subset environment. Next prioritize an operator-host real project pilot and a real external scientific-tool trial, rather than further synthetic infrastructure. See FORGE_PILOT.md.

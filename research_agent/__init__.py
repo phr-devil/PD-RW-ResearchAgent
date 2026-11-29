@@ -1,2 +1,2 @@
 """Lightweight research declaration checks; not an execution or policy authority."""
-__version__ = "0.3.0-dev"
+__version__ = "0.4.0-dev"
