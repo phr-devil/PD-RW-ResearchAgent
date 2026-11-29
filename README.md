@@ -21,4 +21,8 @@
 
 PD-RW 的 WORKFLOW.md 是唯一科研规则权威。旧 Agent、Orchestrator、Experience 和 Case-Knowledge 按需外部复用；不修改旧仓库，不复制私有项目。具体见 [架构](docs/ARCHITECTURE.md)、[迁移](docs/MIGRATION.md)、[验收](evals/PROTOCOL.md)。
 
-当前阶段：框架初版（0.1.0）。真实宿主集成、科学能力对照与新项目实战尚未测量。CLI 通过不代表科学正确性或授权。
+当前阶段：框架与首个计算工具试验（0.2.0-dev）。真实宿主集成、科学能力对照与新项目实战尚未测量。CLI 通过不代表科学正确性或授权。
+
+## 科研能力与专业工具接入
+
+按需读取 [高水平科研策略](skills/research-core/references/frontier.md) 与 [原生工具复用](skills/research-core/references/tooling.md)。[计算试验](docs/COMPUTATION_PILOT.md) 使用真实 SymPy 和 SciPy/HiGHS；可选依赖不自动安装。后续实战顺序见 [NEXT_DEVELOPMENT](docs/NEXT_DEVELOPMENT.md)。

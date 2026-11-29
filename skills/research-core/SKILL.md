@@ -24,3 +24,9 @@ description: Discover valuable scientific questions, develop original theory or 
 - 文献检索、数学核验、代码执行和独立审查按需使用真实宿主工具。工具不足明确标记，不模拟完成；只有独立审查、并行计算或专业互补真正有收益时才额外调用 Agent。
 - 可选 CLI 审核临时决策包声明；声明不是科学证明或运行许可。只用必要字段、原证据引用与最终关键结论。
 - 遇到具体科学构思或失败诊断，读 references/science.md；评估发布效果读 evals/PROTOCOL.md。
+
+## 高水平科研与工具复用
+
+- 在新问题构思、重要结果或成果深化决策时按需读 references/frontier.md。探索重大知识突破或新的计算能力，不将初始最低投稿门槛作为科研上限；理论、数学计算、原创算法、科学发现均可独立成为主贡献。
+- 当前阻碍需要具体工具时读 references/tooling.md，优先调用已验证的原生库、MCP、CLI 或 Skill；不要无理由新建适配器。真实工具执行记录与文献/科学结论分开。
+- 精确线性可辨识性与上限饱和数值界的示例可运行 python -m research_agent.math_probe（需要 SymPy/SciPy）。只在相应数学任务复用，不将示例推广为一般科学规律。
