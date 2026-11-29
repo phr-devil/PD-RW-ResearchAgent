@@ -9,3 +9,7 @@ Goal: highest credible scientific contribution, not more software. Use substanti
 5. Fix real shared failures, re-evaluate only affected behavior; no gratuitous scheduler, repeated state, tool proliferation or new author gates.
 
 Public source code must not contain unpublished project evidence. Keep real research records in their original private roots.
+
+## 0.3.0-dev progress
+
+Native PD-RW-Agent context fallback tested with original hash-matched source subset on synthetic project. Exact rational LP primal/dual certificate tested against analytic optima and exact vertex enumeration. See NATIVE_PILOT.md. Continue operator-host compact resume/Run audit/Forge and independent real research validation; do not replace these by more synthetic fixtures. External specialist execution still pending actual approved isolated host, provider and budget.
