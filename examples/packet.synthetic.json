@@ -1,0 +1,27 @@
+{
+  "project_ref": "synthetic-project (not a real project)",
+  "rule_ref": "example only; actual rule version must be checked",
+  "question": "Can a task quantity be identifiable when the full state is not?",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "theory",
+      "state": "not_run",
+      "independent": false
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "kind": "theory",
+      "state": "candidate",
+      "statement": "A task quantity may remain identifiable.",
+      "scope": "Synthetic hypothesis; assumptions not established.",
+      "evidence_ids": [
+        "E1"
+      ]
+    }
+  ],
+  "next_action": "Construct counterexamples and determine conditions.",
+  "decision_reason": "Resolve the key mathematical uncertainty before selecting a solver."
+}

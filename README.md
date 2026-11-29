@@ -1,5 +1,24 @@
 # PD-RW-ResearchAgent
 
-Independent, science-first research agent framework. PD-RW remains the authority for scientific policy and author authorization.
+独立的科学问题驱动科研 Agent。目标：在真实资源与授权内尽快形成高价值、可独立支持、可复用的原创科研成果，优先 Q1、可信 Q2+ 投稿潜力，不保证发表或引用。
 
-This repository starts independently of the legacy agent. No private research artifacts are included.
+## 快速开始
+
+1. 在 Codex 或其他支持仓库指令的宿主中打开本仓库；显式选择 PD-RW 并提供真实项目根目录及规则仓库位置。
+2. 读取 [AGENTS.md](AGENTS.md) 与 [核心 Skill](skills/research-core/SKILL.md)。续做已有项目时先恢复原始 STATE / RESEARCH_RECORD，不重新选题。
+3. Python 3.10+，无第三方依赖。可选的声明审计：
+   `python -m research_agent audit examples/packet.synthetic.json`
+   测试：`python -m unittest discover -s tests -v`（从仓库根目录执行）。
+4. 遇到实际科学阻碍才读 [研究策略](skills/research-core/references/science.md)；收敛与独立验证按原 PD-RW 规则。
+
+## 架构
+
+- AGENTS.md：宿主入口、最小规则路由。
+- skills/research-core：科学思考、自主研究循环、实验设计与证据决策。
+- research_agent：轻量声明检查 CLI；不执行实验、不授予权限、不保存第二套状态。
+- docs：架构、迁移边界和真实科研验收。
+- examples / tests：公开合成示例和确定性回归测试。
+
+PD-RW 的 WORKFLOW.md 是唯一科研规则权威。旧 Agent、Orchestrator、Experience 和 Case-Knowledge 按需外部复用；不修改旧仓库，不复制私有项目。具体见 [架构](docs/ARCHITECTURE.md)、[迁移](docs/MIGRATION.md)、[验收](evals/PROTOCOL.md)。
+
+当前阶段：框架初版（0.1.0）。真实宿主集成、科学能力对照与新项目实战尚未测量。CLI 通过不代表科学正确性或授权。
