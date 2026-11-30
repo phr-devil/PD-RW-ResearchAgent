@@ -21,7 +21,7 @@
 
 PD-RW 的 WORKFLOW.md 是唯一科研规则权威。旧 Agent、Orchestrator、Experience 和 Case-Knowledge 按需外部复用；不修改旧仓库，不复制私有项目。具体见 [架构](docs/ARCHITECTURE.md)、[迁移](docs/MIGRATION.md)、[验收](evals/PROTOCOL.md)。
 
-当前阶段：科研框架、数学认证、旧 Agent 原生读取及 Forge DEV 验证（0.4.0-dev）。真实宿主集成、科学能力对照与新项目实战尚未测量。CLI 通过不代表科学正确性或授权。
+当前阶段：科研框架、数学认证、旧 Agent 原生读取及 Forge DEV 验证（0.5.0-dev）。真实宿主集成、科学能力对照与新项目实战尚未测量。CLI 通过不代表科学正确性或授权。
 
 ## 科研能力与专业工具接入
 
@@ -30,3 +30,5 @@ PD-RW 的 WORKFLOW.md 是唯一科研规则权威。旧 Agent、Orchestrator、E
 [精确优化与原生读取试验](docs/NATIVE_PILOT.md)：新增求解器独立有理数证书与旧 Agent 真实源码读取试验。仅公开合成工件；未完成真实项目联调。
 
 [Forge 原生验证试验](docs/FORGE_PILOT.md)：分类及组均值回归的独立指标复算、工件完整性与配对组 bootstrap；需要受信任的原生 Forge 环境和真实本地 DEV 访问授权。
+
+[严格任务区间认证](docs/CERTIFIED_BOUNDS_PILOT.md)：上限饱和与有界后测量误差条件下的精确上下界、端点证书及最坏绝对误差；仅支持明确数学模型，不是物理验证。

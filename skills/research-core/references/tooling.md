@@ -42,3 +42,5 @@ When native MCP is unavailable and a permitted version-checked PD-RW-Agent insta
 ## Native Forge DEV comparison (verified on synthetic fixtures)
 
 Use `python -m research_agent forge-compare --project-root ROOT --forge-root FORGE --baseline B.json --candidate C.json --metric MAE` (or macro_F1, balanced_accuracy, RMSE). Operator-approved interpreter must already expose the intended Forge core package. The native evaluator logs dataset access, so permission covers those writes as well as reads. Only project-relative DEV inputs and comparable VALID Runs; regression uses group_mean. Results are independently recomputed metric arithmetic and exploratory group intervals, not training provenance or scientific confirmation. See docs/FORGE_PILOT.md.
+
+For upper-clipped exact rational linear measurements with independently bounded post-clip error, use `research_agent.certified_bounds.certified_clipped_bounds`. Only EXACT_CONDITIONAL_INTERVAL yields two attained certified bounds and conditional minimax absolute error. See docs/CERTIFIED_BOUNDS_PILOT.md; no empirical or statistical claim.

@@ -10,7 +10,7 @@ Use an operator-controlled interpreter with the approved Forge core already avai
 
 ## Actual local verification
 
-40/40 full tests passed with local reconstructed upstream source subsets on PYTHONPATH (PD-RW-Agent and Forge) and existing scientific Python libraries. Sixteen new Forge tests (11 classification/CLI, 5 regression) include real sklearn dummy/logistic and dummy/linear regression fits on synthetic grouped data. Classification fixture: 16 groups, 4 DEV evaluation groups, macro_F1 1/3 vs 1; regression fixture: 8 groups with unequal sizes, 4 evaluation groups, independently computed group-mean MAE/RMSE. These intentionally simple fixtures test arithmetic, not algorithm novelty.
+40/40 full tests passed with local reconstructed upstream source subsets on PYTHONPATH (PD-RW-Agent and Forge) and existing scientific Python libraries. Seventeen new Forge tests (12 classification/CLI, 5 regression) include real sklearn dummy/logistic and dummy/linear regression fits on synthetic grouped data. Classification fixture: 16 groups, 4 DEV evaluation groups, macro_F1 1/3 vs 1; regression fixture: 8 groups with unequal sizes, 4 evaluation groups, independently computed group-mean MAE/RMSE. These intentionally simple fixtures test arithmetic, not algorithm novelty.
 
 Rejects score tampering, modified raw artifact, false truth, wrong fold, protocol mismatch, protected paths, SEALED split, external dataset path, unverified declared labels, overlapping train/dev groups and wrong metric family. Native comparison uses recomputed values despite permitted reporting rounding.
 
